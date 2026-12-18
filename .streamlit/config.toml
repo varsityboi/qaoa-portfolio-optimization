@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#2370cd"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f7f8"
+textColor = "#191919"
+borderColor = "#e2e2e2"
+dataframeBorderColor = "#e8e8e8"
+showWidgetBorder = true
+baseRadius = "small"
+font = "sans-serif"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+headingFontSizes = ["1.75rem", "1.35rem", "1.1rem", "1rem", "0.95rem", "0.9rem"]
+metricValueFontSize = "1.4rem"
+metricValueFontWeight = 500
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
